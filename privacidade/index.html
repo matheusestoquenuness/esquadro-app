@@ -44,7 +44,7 @@
     .updated { color: var(--dim); font-size: 15px; margin: 18px 0 28px; }
     .summary {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
       margin: 0 0 36px;
       padding: 0;
@@ -72,6 +72,10 @@
     a { color: var(--accent); }
     .note { color: var(--dim); font-size: 15px; }
     footer { margin-top: 44px; color: var(--dim); font-size: 14px; }
+    @media (max-width: 520px) {
+      .summary { grid-template-columns: 1fr; }
+      h1 { font-size: 26px; }
+    }
   </style>
 </head>
 <body>
